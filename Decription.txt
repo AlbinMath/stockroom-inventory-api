@@ -1,0 +1,38 @@
+Background
+Stockroom is a private, MongoDB-backed inventory API. Successful creates disappear, updates return stale data, and users can access other accounts' items.
+
+Task
+Persist items to the real database and return what was actually stored. Authenticate every request, validate its input, and scope all reads, updates, and deletes to the owner. Updates must check and increment the version atomically, so concurrent edits on one version succeed exactly once. Enforce unique SKUs per owner, and map storage errors to the correct status codes.
+
+What This Problem Tests
+MongoDB persistence and CRUD
+Authorization and ownership checks
+Optimistic locking and atomic updates
+Uniqueness constraints and concurrency
+Input validation and error mapping
+HTTP REST APIs and status codes
+Difficulty
+Hard
+Topics
+Debugging
+Database
+Authorization
+Optimistic Locking
+Concurrency
+Input Validation
+REST API
+CRUD
+Company
+Frequency
+AI agent
+Allowed
+Time limit
+75min
+Seen this question in a real interview before?
+
+1/6
+Yes
+No
+Submissions
+No submissions yet
+Start practice and ship a first pass — even a partial one gets you a score to build on.
