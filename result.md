@@ -1,6 +1,7 @@
 # Inventory API (Stockroom) — Submission Result
 
 - **Problem:** [Inventory API (`stockroom-inventory`)](https://leetcode.com/project/?detail=stockroom-inventory)
+- **Report:** [Submission Report](https://leetcode.com/project/stockroom-inventory/report/egtcmg/)
 - **Language / Runtime:** Python 3.11
 - **Submitted:** Nov 30, 2026 19:42
 - **Time Spent:** 36m 18s
